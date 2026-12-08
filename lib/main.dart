@@ -78,7 +78,7 @@ class MusicLogScreen extends StatefulWidget {
 }
 
 class _MusicLogScreenState extends State<MusicLogScreen> {
-  final String baseUrl = 'http://10.205.122.62:8000';
+  final String baseUrl = 'http://10.192.146.181:8000';
 
   List<dynamic> logs = [];
   bool isLoading = true;
@@ -289,7 +289,7 @@ class StatsScreen extends StatefulWidget {
 }
 
 class _StatsScreenState extends State<StatsScreen> {
-  final String baseUrl = 'http://10.205.122.62:8000';
+  final String baseUrl = 'http://10.192.146.181:8000';
   Map<String, dynamic>? stats;
   bool isLoading = true;
   String errorMessage = '';
